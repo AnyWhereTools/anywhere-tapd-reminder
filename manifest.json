@@ -3,7 +3,7 @@
   "uiApiVersion": 1,
   "name": "TAPD Bug 提醒",
   "author": "AnyWhere",
-  "description": "只读检查分配给我的 TAPD 缺陷。开启后按本地时间自动检查，默认每 30 秒一次。",
+  "description": "按项目和时段检查分配给我的 TAPD 缺陷，默认每 30 秒一次。需要支持后台轮询（polling）的 AnyWhere，v0.1.0 暂不支持。",
   "icon": "ladybug.fill",
   "actions": [{
     "id": "tapd",
